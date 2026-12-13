@@ -5,13 +5,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> Home page</title>
+    <title>Home Page | Mr. Saucy Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+        <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&display=swap" rel="stylesheet">
 </head>
 
-<body>
-    <header>
+<body id="top">
+    <header id="site-header" class="site-header">
         <center>
-            <h1>🍔 MR. SAUCY RESTAURANT 🍕</h1>
+            <h1 id="restaurant-title" class="fade-in">🍔 MR. SAUCY RESTAURANT 🍕</h1>
             <h3>Delicious Moments, Unforgettable Taste!</h3>
             <p>
                 <b>Fresh Food | Amazing Taste | Quality Ingredients</b>
@@ -19,22 +21,22 @@
 
         </center>
         <hr>
-             <nav>
+             <nav class="main-nav">
             <center>
 
-              <button><a href="Home.html">HOME</a></button> &nbsp;&nbsp; | &nbsp;&nbsp;
-                <button><a href="about.html">ABOUT US</a></button> &nbsp;&nbsp; | &nbsp;&nbsp;
-                <button><a href="services.html">SERVICES</a></button> &nbsp;&nbsp; | &nbsp;&nbsp;
-                <button><a href="contact.html">CONTACT US</a></button> &nbsp;&nbsp; | &nbsp;&nbsp;
-              <button>  <a href="faqs.html">FAQs</a>
+              <button class="nav-button"><a href="Home.html">HOME</a></button> &nbsp;&nbsp; | &nbsp;&nbsp;
+                <button class="nav-button"><a href="about.html">ABOUT US</a></button> &nbsp;&nbsp; | &nbsp;&nbsp;
+                <button class="nav-button"><a href="services.html">SERVICES</a></button> &nbsp;&nbsp; | &nbsp;&nbsp;
+                <button class="nav-button"><a href="contact.html">CONTACT US</a></button> &nbsp;&nbsp; | &nbsp;&nbsp;
+              <button class="nav-button">  <a href="faqs.html">FAQs</a>
             </center>
         </nav>
         <hr>
     </header>
-      <main>
-                <section>
+      <main id="main-content" class="container">
+                <section class="hero-section">
             <center>
-                <h1>WELCOME TO MR. SAUCY!</h1>
+                <h1 class="fade-in">WELCOME TO MR. SAUCY!</h1>
                 <h2>Discover the Real Taste of Happiness</h2>
                 <p>
                     Get ready to enjoy delicious burgers, cheesy pizzas,
@@ -45,8 +47,8 @@
                     We bring together amazing flavors, fresh ingredients
                     and mouth-watering recipes to make every visit special.
                 </p>
-                <figure>
-                    <img
+                <figure class="hero-image">
+                    <img class="food-image"
                     src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=1000"
                     alt="Delicious freshly prepared pizza"
                     width="750"
@@ -58,16 +60,16 @@
 
                 </figure>
                 <h3>Your Favorite Food Destination!</h3>
-                <a href="#popular">EXPLORE OUR FOOD</a>
+                <a class="action-link" href="#popular">EXPLORE OUR FOOD</a>
                 &nbsp;&nbsp;
-                <a href="#deals">VIEW SPECIAL DEALS</a>
+                <a class="action-link" href="#deals">VIEW SPECIAL DEALS</a>
 
             </center>
 
         </section>
 
         <hr>
-            <section id="popular">
+            <section id="popular" class="popular-section">
             <center>
                 <h1>OUR POPULAR FOOD COLLECTION</h1>
                 <h3>Fresh, Delicious and Made to Satisfy!</h3>
@@ -77,7 +79,7 @@
                     something special for every food lover.
                 </p>
             </center>
-            <table border="1" width="100%" cellpadding="10">
+            <table class="food-table">
                 <caption>
                     <h2>MR. SAUCY FOOD</h2>
                 </caption>
@@ -89,7 +91,7 @@
                 </tr>
                 <tr>
                     <td align="center">
-                        <img
+                        <img class="food-image"
                         src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400"
                         alt="Classic Burger"
                         width="170"
@@ -105,7 +107,7 @@
                 </tr>
                 <tr>
                     <td align="center">
-                        <img
+                        <img class="food-image"
                         src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400"
                         alt="Special Pizza"
                         width="170"
@@ -120,7 +122,7 @@
                 </tr>
                 <tr>
                     <td align="center">
-                        <img
+                        <img class="food-image"
                         src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=400"
                         alt="French Fries"
                         width="170"
@@ -135,7 +137,7 @@
                 </tr>
                 <tr>
                     <td align="center">
-                        <img
+                        <img class="food-image"
                         src="https://images.unsplash.com/photo-1561758033-d89a9ad46330?w=400"
                         alt="Chicken Sandwich"
                         width="170"
@@ -150,7 +152,7 @@
                 </tr>
                   <tr>
                     <td align="center">
-                        <img
+                        <img class="food-image"
                         src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=400"
                         alt="Cheese Burger"
                         width="170"
@@ -165,7 +167,7 @@
                 </tr>
                 <tr>
                     <td align="center">
-                        <img
+                        <img class="food-image"
                         src="https://images.unsplash.com/photo-1547592180-85f173990554?w=400"
                         alt="Fresh Salad"
                         width="170"
@@ -180,7 +182,7 @@
                 </tr>
                 <tr>
                     <td align="center">
-                        <img
+                        <img class="food-image"
                         src="https://images.unsplash.com/photo-1579954115545-a95591f28bfc?w=400"
                         alt="Chocolate Milkshake"
                         width="170"
@@ -195,7 +197,7 @@
                 </tr>
                 <tr>
                     <td align="center">
-                        <img
+                        <img class="food-image"
                         src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400"
                         alt="Ice Cream"
                         width="170"
@@ -210,7 +212,7 @@
                 </tr>
                 <tr>
                     <td align="center">
-                        <img
+                        <img class="food-image"
                         src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=400"
                         alt="Coffee"
                         width="170"
@@ -226,12 +228,12 @@
             </table>
         </section>
         <hr>
-        <section>
+        <section class="chef-section">
             <center>
                 <h1> CHEF'S SPECIAL </h1>
                 <h2>Mr. Saucy Signature Burger</h2>
-                <figre>
-                    <img
+                <figure class="chef-image">
+                    <img class="food-image"
                     src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=650"
                     alt="Mr Saucy Signature Burger"
                     width="450"
@@ -240,7 +242,7 @@
                     <figcaption>
                         <b>Our Most Loved Signature Burger</b>
                     </figcaption>
-                </figue>
+                </figure>
                 <p>
                     Enjoy the ultimate burger experience with a
                     juicy patty, fresh vegetables, melted cheese
@@ -253,7 +255,7 @@
             </center>
         </section>
         <hr>
-        <section id="deals">
+        <section id="deals" class="deals-section">
             <center>
                 <h1> 🎉TODAY'S SPECIAL DEALS 🎉</h1>
                 <h3>More Taste, More Happiness, More Savings!</h3>
@@ -262,7 +264,7 @@
                     at special prices.
                 </p>
             </center>
-            <table border="1" width="100%" cellpadding="12">
+            <table class="deals-table">
                 <tr>
                     <th>Deal</th>
                     <th>Food Combination</th>
@@ -297,12 +299,12 @@
             </center>
         </section>
         <hr>
-        <section>
+        <section class="reviews-section">
             <center>
                 <h1>WHAT OUR CUSTOMERS SAY</h1>
                 <h3>Happy Customers, Happy Moments!</h3>
             </center>
-            <article>
+            <article class="review-card">
                 <h3>⭐ Customer Review 1</h3>
                 <blockquote>
                     "The burgers are amazing! The taste and
@@ -311,7 +313,7 @@
                 </blockquote>
                 <p><b>Rating:</b> ⭐⭐⭐⭐⭐</p>
             </article>
-            <article>
+            <article class="review-card">
                 <h3>⭐ Customer Review 2</h3>
                 <blockquote>
                     "A wonderful place to enjoy delicious
@@ -319,7 +321,7 @@
                 </blockquote>
                 <p><b>Rating:</b> ⭐⭐⭐⭐⭐</p>
             </article>
-            <article>
+            <article class="review-card">
                 <h3>⭐ Customer Review 3</h3>
                 <blockquote>
                     "Their special pizza is full of flavor.
@@ -329,7 +331,7 @@
             </article>
         </section>
         <hr>
-             <section>
+             <section class="cta-section">
             <center>
                 <h1>READY FOR A DELICIOUS EXPERIENCE?</h1>
                 <h2>Good Food. Great Taste. Amazing Memories!</h2>
@@ -349,7 +351,7 @@
         </section>
 
     </main>
-    <footer>
+    <footer id="site-footer" class="site-footer">
         <hr>
         <center>
             <h2>🍔 MR. SAUCY RESTAURANT 🍕</h2>
@@ -371,6 +373,7 @@
 
             </p>
         </center>
+            <p class="back-to-top"><a href="#top">Back to top ↑</a></p>
     </footer>
 
 </body>

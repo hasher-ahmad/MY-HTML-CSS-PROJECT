@@ -1,0 +1,320 @@
+/* Mr. Saucy Restaurant - External CSS
+   Save this file in the same folder as Home.html. */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #30231f;
+    background: #fffaf4;
+}
+
+.site-header {
+    padding: 22px 15px 16px;
+    color: #fff;
+    text-align: center;
+    background: linear-gradient(120deg, #741b12, #c94b20, #ef8b28);
+    animation: slideDown 0.9s ease both;
+}
+
+#restaurant-title {
+    margin: 5px 0;
+    letter-spacing: 1px;
+    text-shadow: 2px 3px 5px rgba(0, 0, 0, 0.3);
+     font-weight: 700;
+     font-family: 'Oswald', sans-serif;
+     font-weight:bold;
+}
+
+.site-header h3,
+.site-header p {
+    margin: 7px 0;
+}
+
+.main-nav {
+    margin-top: 18px;
+}
+
+.nav-button {
+    margin: 5px 3px;
+    padding: 9px 15px;
+    border: 2px solid #ffe0a8;
+    border-radius: 22px;
+    background: #fff4df;
+    transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.nav-button a {
+    color: #7b2417;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-button:hover {
+    background: #ffc45c;
+    transform: translateY(-4px);
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #e8c8a5;
+    margin: 28px 0;
+}
+
+.container {
+    width: min(1100px, 92%);
+    margin: 0 auto;
+}
+
+section {
+    padding: 28px 18px;
+    margin: 25px 0;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 4px 18px rgba(95, 49, 22, 0.08);
+    animation: fadeUp 0.8s ease both;
+}
+
+section h1 {
+    color: #9c2f1b;
+    font-family:oswald,sans-serif;
+     font-weight: 700;
+}
+
+section h2,
+section h3 {
+    color: #a94a22;
+     font-family:oswald,sans-serif;
+      font-weight: 700;
+}
+
+.hero-section {
+    padding-top: 42px;
+    padding-bottom: 42px;
+    background: linear-gradient(135deg, #fff2df, #fffaf4);
+}
+
+.hero-image img {
+    width: min(750px, 100%);
+    height: auto;
+    max-height: 380px;
+    object-fit: cover;
+}
+
+figure {
+    margin: 22px auto;
+}
+
+figcaption {
+    margin-top: 9px;
+    color: #8d351d;
+}
+
+.food-image {
+    display: block;
+    width: 170px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.food-image:hover {
+    transform: scale(1.07);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.2);
+}
+
+.food-table,
+.deals-table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 10px;
+    background: #fff;
+}
+
+.food-table caption {
+    color: #9c2f1b;
+}
+
+.food-table th,
+.deals-table th {
+    padding: 13px;
+    color: #fff;
+    background: #9c2f1b;
+}
+
+.food-table td,
+.deals-table td {
+    padding: 12px;
+    border: 1px solid #f0d9c4;
+}
+
+.food-table tr:nth-child(even),
+.deals-table tr:nth-child(even) {
+    background: #fff3e6;
+}
+
+.food-table tr,
+.deals-table tr {
+    transition: background 0.25s ease;
+}
+
+.food-table tr:hover,
+.deals-table tr:hover {
+    background: #ffe1bd;
+}
+
+.chef-section {
+    background: #fff4e8;
+}
+
+.chef-image img {
+    width: min(450px, 100%);
+    height: auto;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(80, 36, 15, 0.18);
+    transition: transform 0.35s ease;
+}
+
+.chef-image img:hover {
+    transform: scale(1.035) rotate(-1deg);
+}
+
+.action-link,
+.cta-section a {
+    display: inline-block;
+    margin: 8px;
+    padding: 10px 17px;
+    border-radius: 24px;
+    color: #fff;
+    background: #a9361d;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.action-link:hover,
+.cta-section a:hover {
+    color: #4d1b10;
+    background: #ffc45c;
+    transform: translateY(-3px);
+}
+
+.review-card {
+    margin: 16px 0;
+    padding: 16px 20px;
+    border-left: 5px solid #e47a27;
+    border-radius: 8px;
+    background: #fff3e6;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.review-card:hover {
+    transform: translateX(6px);
+    box-shadow: 0 5px 15px rgba(95, 49, 22, 0.12);
+}
+
+.review-card blockquote {
+    margin: 8px 0;
+    font-style: italic;
+}
+
+.cta-section {
+    text-align: center;
+    background: linear-gradient(135deg, #fff0d8, #ffe0bd);
+}
+
+.site-footer {
+    padding: 22px 12px;
+    color: #fff;
+    text-align: center;
+    background: #542016;
+}
+
+.site-footer a {
+    color: #ffd28b;
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.back-to-top {
+    margin-top: 18px;
+}
+
+/* CSS animations */
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(22px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.fade-in {
+    animation: fade-in 1.2s ease both;
+}
+
+/* Make tables and navigation comfortable on smaller screens. */
+@media (max-width: 786px) {
+    .container {
+        width: 96%;
+    }
+
+    section {
+        padding: 20px 10px;
+    }
+
+    .food-table,
+    .deals-table {
+        font-size: 13px;
+    }
+
+    .food-table td,
+    .food-table th,
+    .deals-table td,
+    .deals-table th {
+        padding: 7px 5px;
+    }
+
+    .food-image {
+        width: 95px;
+        height: 75px;
+    }
+
+    .nav-button {
+        padding: 7px 10px;
+    }
+}
+
