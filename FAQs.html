@@ -1,169 +1,155 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>FAQs | Mr. Saucy</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQs | Mr. Saucy Restaurant</title>
+    <link rel="stylesheet" href="FAQs.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <center>
-            <h1>🍔 MR. SAUCY RESTAURANT 🍕</h1>
-            <h3>Delicious Moments, Unforgettable Taste!</h3>
-            <p>
-                <b>Fresh Food | Amazing Taste | Quality Ingredients</b>
-            </p>
+    <header class="site-header">
+        <h1 id="restaurant-title">🍔 MR. SAUCY RESTAURANT 🍕</h1>
+        <h3>Delicious Moments, Unforgettable Taste!</h3>
+        <p><strong>Fresh Food | Amazing Taste | Quality Ingredients</strong></p>
 
-        </center>
-        <hr>
-       <center>
-      <button> <a href="Home.html">HOME</a> </button>&nbsp;&nbsp; | &nbsp;&nbsp; 
-      <button> <a href="about.html">ABOUT US</a></button> &nbsp;&nbsp; | &nbsp;&nbsp;
-      <button> <a href="services.html">SERVICES</a></button> &nbsp;&nbsp; | &nbsp;&nbsp;
-      <button> <a href="contact.html">CONTACT US</a></button> &nbsp;&nbsp; | &nbsp;&nbsp;
-     <button>  <a href="faqs.html">FAQs</a></button>
-    </center><hr>
-  <main class="faq-page">
-    <section class="page-intro">
-      <h1>Frequently Asked Questions</h1>
-      <p>Got a question about Mr. Saucy? Find the answer below, or scroll to the bottom and leave us a message in Contacts Us Page.</p>
-    </section>
-    <nav class="faq-categories" aria-label="FAQ categories">
-      <h2>Jump to a topic</h2>
-      <ul>
-        <li><a href="#order-faqs">Orders & Delivery</a></li>
-        <li><a href="#booking-faqs">Reservations</a></li>
-        <li><a href="#allergen-faqs">Allergens & Diets</a></li>
-      </ul>
-    </nav>
-    <section id="menu-faqs" class="faq-section">
-      <h2>Menu & Sauces</h2>
+        <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-button"><a href="Home.html">HOME</a></button> &nbsp;&nbsp; | &nbsp;&nbsp;
+                <button class="nav-button"><a href="about.html">ABOUT US</a></button> &nbsp;&nbsp; | &nbsp;&nbsp;
+                <button class="nav-button"><a href="services.html">SERVICES</a></button> &nbsp;&nbsp; | &nbsp;&nbsp;
+                <button class="nav-button"><a href="contact.html">CONTACT US</a></button> &nbsp;&nbsp; | &nbsp;&nbsp;
+              <button class="nav-button">  <a href="faqs.html">FAQs</a>
+        </nav>
+    </header>
 
-      <details class="faq-item">
-        <summary>What makes Mr. Saucy different from other restaurants?</summary>
-        <p>Every dish is built around our house-made sauces, prepared fresh each day from our own recipes.</p>
-      </details>
+    <main class="container faq-page">
+        <section class="page-intro">
+            <p class="eyebrow">WE ARE HERE TO HELP</p>
+            <h1>Frequently Asked Questions</h1>
+            <p>Got a question about Mr. Saucy? Find the answer below, or visit our Contact Us page to send us a message.</p>
+        </section>
 
-      <details class="faq-item">
-        <summary>Can I buy your sauces to take home?</summary>
-        <p>Yes! Our signature sauces are available in bottles at the counter. Ask a team member for today's selection.</p>
-      </details>
+        <nav class="faq-categories" aria-label="FAQ categories">
+            <h2>Jump to a topic</h2>
+            <div class="category-links">
+                <a href="#menu-faqs">Menu &amp; Sauces</a>
+                <a href="#order-faqs">Orders &amp; Delivery</a>
+                <a href="#booking-faqs">Reservations</a>
+                <a href="#allergen-faqs">Allergens &amp; Diets</a>
+            </div>
+        </nav>
 
-      <details class="faq-item">
-        <summary>Do you change the menu?</summary>
-        <p>Our core menu stays the same, but we add seasonal specials and limited-time sauces throughout the year.</p>
-      </details>
+        <section id="menu-faqs" class="faq-section">
+            <h2>Menu &amp; Sauces</h2>
+            <details class="faq-item">
+                <summary>What makes Mr. Saucy different from other restaurants?</summary>
+                <p>Every dish is built around our house-made sauces, prepared fresh each day from our own recipes.</p>
+            </details>
+            <details class="faq-item">
+                <summary>Can I buy your sauces to take home?</summary>
+                <p>Yes! Our signature sauces are available in bottles at the counter. Ask a team member for today's selection.</p>
+            </details>
+            <details class="faq-item">
+                <summary>Do you change the menu?</summary>
+                <p>Our core menu stays the same, but we add seasonal specials and limited-time sauces throughout the year.</p>
+            </details>
+            <details class="faq-item">
+                <summary>Can I mix and match sauces on my dish?</summary>
+                <p>Absolutely. You can choose up to two sauces per dish at no extra charge.</p>
+            </details>
+        </section>
 
-      <details class="faq-item">
-        <summary>Can I mix and match sauces on my dish?</summary>
-        <p>Absolutely. You can choose up to two sauces per dish at no extra charge.</p>
-      </details>
-    </section>
-    <section id="order-faqs" class="faq-section">
-      <h2>Orders & Delivery</h2>
+        <section id="order-faqs" class="faq-section">
+            <h2>Orders &amp; Delivery</h2>
+            <details class="faq-item">
+                <summary>Do you offer delivery?</summary>
+                <p>Yes, we deliver within our local delivery area. Delivery fees and minimum order amounts are listed in the table below.</p>
+            </details>
+            <details class="faq-item">
+                <summary>How long does delivery take?</summary>
+                <p>Most orders arrive within 30 to 45 minutes, depending on distance and how busy we are.</p>
+            </details>
+            <details class="faq-item">
+                <summary>Can I order for pickup?</summary>
+                <p>Yes. Place your order, choose "Pickup", and we'll have it ready at the counter when you arrive.</p>
+            </details>
+            <details class="faq-item">
+                <summary>What payment methods do you accept?</summary>
+                <p>We accept cash, debit and credit cards, and popular mobile payment options.</p>
+            </details>
+            <details class="faq-item">
+                <summary>What if my order is wrong or missing something?</summary>
+                <p>Please contact us right away using the form below or by phone, and we'll make it right.</p>
+            </details>
+        </section>
 
-      <details class="faq-item">
-        <summary>Do you offer delivery?</summary>
-        <p>Yes, we deliver within our local delivery area. Delivery fees and minimum order amounts are listed in the table below.</p>
-      </details>
+        <section id="booking-faqs" class="faq-section">
+            <h2>Reservations</h2>
+            <details class="faq-item">
+                <summary>Do I need to book a table?</summary>
+                <p>Walk-ins are always welcome, but we recommend booking for groups of 5 or more, especially on weekends.</p>
+            </details>
+            <details class="faq-item">
+                <summary>How do I make a reservation?</summary>
+                <p>Call us or send a message through our Contact page with your name, date, time and number of guests.</p>
+            </details>
+            <details class="faq-item">
+                <summary>Can you host birthdays or large events?</summary>
+                <p>Yes! Contact us in advance and we'll help arrange seating and a set menu for your group.</p>
+            </details>
+            <details class="faq-item">
+                <summary>What is your cancellation policy?</summary>
+                <p>Please let us know at least 2 hours before your booking if your plans change.</p>
+            </details>
+        </section>
 
-      <details class="faq-item">
-        <summary>How long does delivery take?</summary>
-        <p>Most orders arrive within 30 to 45 minutes, depending on distance and how busy we are.</p>
-      </details>
+        <section id="allergen-faqs" class="faq-section">
+            <h2>Allergens &amp; Dietary Needs</h2>
+            <details class="faq-item">
+                <summary>Do you have vegetarian or vegan options?</summary>
+                <p>Yes. Look for the vegetarian and vegan labels on our Menu page, and ask staff to confirm sauce ingredients.</p>
+            </details>
+            <details class="faq-item">
+                <summary>Is your food halal?</summary>
+                <p>Please ask our team about our current sourcing and certification so we can give you accurate details.</p>
+            </details>
+            <details class="faq-item">
+                <summary>What if I have a food allergy?</summary>
+                <p>Tell your server or add a note to your order. Our kitchen handles common allergens, so we cannot guarantee a completely allergen-free environment.</p>
+            </details>
 
-      <details class="faq-item">
-        <summary>Can I order for pickup?</summary>
-        <p>Yes. Place your order, choose "Pickup", and we'll have it ready at the counter when you arrive.</p>
-      </details>
+            <h3 class="heat-title">🌶️ Sauce Heat Level Guide</h3>
+            <dl class="heat-guide">
+                <dt>Mild</dt>
+                <dd>Smooth, creamy and full of flavour with little to no heat. Great for everyone.</dd>
+                <dt>Medium</dt>
+                <dd>A gentle kick that builds slowly. Perfect if you like a little spice.</dd>
+                <dt>Hot</dt>
+                <dd>Bold and fiery. For serious heat lovers.</dd>
+                <dt>Extra Saucy</dt>
+                <dd>Our hottest sauce. Try at your own risk!</dd>
+            </dl>
+        </section>
 
-      <details class="faq-item">
-        <summary>What payment methods do you accept?</summary>
-        <p>We accept cash, debit and credit cards, and popular mobile payment options.</p>
-      </details>
+        <section id="ask-question" class="ask-form">
+            <h2>Still Have a Question?</h2>
+            <p>Can't find what you're looking for? Visit our Contact Us page and send us your question. We'll reply as soon as possible.</p>
+            <a class="action-link" href="contact.html">Contact Us</a>
+        </section>
+    </main>
 
-      <details class="faq-item">
-        <summary>What if my order is wrong or missing something?</summary>
-        <p>Please contact us right away using the form below or by phone, and we'll make it right.</p>
-      </details>
-    </section>
-    <section id="booking-faqs" class="faq-section">
-      <h2>Reservations</h2>
-
-      <details class="faq-item">
-        <summary>Do I need to book a table?</summary>
-        <p>Walk-ins are always welcome, but we recommend booking for groups of 5 or more, especially on weekends.</p>
-      </details>
-
-      <details class="faq-item">
-        <summary>How do I make a reservation?</summary>
-        <p>Call us or send a message through our Contact page with your name, date, time and number of guests.</p>
-      </details>
-
-      <details class="faq-item">
-        <summary>Can you host birthdays or large events?</summary>
-        <p>Yes! Contact us in advance and we'll help arrange seating and a set menu for your group.</p>
-      </details>
-
-      <details class="faq-item">
-        <summary>What is your cancellation policy?</summary>
-        <p>Please let us know at least 2 hours before your booking if your plans change.</p>
-      </details>
-    </section>
-    <section id="allergen-faqs" class="faq-section">
-      <h2>Allergens & Dietary Needs</h2>
-
-      <details class="faq-item">
-        <summary>Do you have vegetarian or vegan options?</summary>
-        <p>Yes. Look for the vegetarian and vegan labels on our Menu page, and ask staff to confirm sauce ingredients.</p>
-      </details>
-
-      <details class="faq-item">
-        <summary>Is your food halal?</summary>
-        <p>Please ask our team about our current sourcing and certification so we can give you accurate details.</p>
-      </details>
-
-      <details class="faq-item">
-        <summary>What if I have a food allergy?</summary>
-        <p>Tell your server or add a note to your order. Our kitchen handles common allergens, so we cannot guarantee a completely allergen-free environment.</p>
-      </details>
-
-      <h3>Sauce Heat Level Guide</h3>
-      <dl class="heat-guide">
-        <dt>Mild</dt>
-        <dd>Smooth, creamy and full of flavour with little to no heat. Great for everyone.</dd>
-
-        <dt>Medium</dt>
-        <dd>A gentle kick that builds slowly. Perfect if you like a little spice.</dd>
-
-        <dt>Hot</dt>
-        <dd>Bold and fiery. For serious heat lovers.</dd>
-
-        <dt>Extra Saucy</dt>
-        <dd>Our hottest sauce. Try at your own risk!</dd>
-      </dl>
-    </section>
-    <section id="ask-question" class="faq-section ask-form">
-      <h2>Still Have a Question?</h2>
-      <p>Can't find what you're looking for? Send it our way and we'll reply as soon as possible. Our Information is given below.</p>
-    </section>
-
-  </main>
-  <footer>
-        <hr>
-        <center>
-            <h2>🍔 MR. SAUCY RESTAURANT 🍕</h2>
-            <p>
-                Delicious Food | Amazing Taste | Happy Moments
-            </p>
-            <p>
-                <a href="index.html">Home</a> |
-                <a href="about.html">About Us</a> |
-                <a href="services.html">Services</a> |
-                <a href="contact.html">Contact Us</a> |
-                <a href="faqs.html">FAQs</a>
-            </p>
-        </center>
+    <footer class="site-footer">
+        <h2>🍔 MR. SAUCY RESTAURANT 🍕</h2>
+        <p>Delicious Food | Amazing Taste | Happy Moments</p>
+        <nav class="footer-links" aria-label="Footer navigation">
+            <a href="Home.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="FAQs.html">FAQs</a>
+        </nav>
+        <p class="copyright">© Mr. Saucy Restaurant. All rights reserved.</p>
     </footer>
 
 </body>

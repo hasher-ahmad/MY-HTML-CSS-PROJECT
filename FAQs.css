@@ -1,0 +1,332 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #30231f;
+    background: #fffaf4;
+}
+
+/* Header: matches the Home page theme */
+.site-header {
+     padding: 22px 15px 16px;
+    color: #fff;
+    text-align: center;
+    background: linear-gradient(120deg, #741b12, #c94b20, #ef8b28);
+    animation: slideDown 0.9s ease both;
+}
+
+#restaurant-title {
+    margin: 5px 0;
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-shadow: 2px 3px 5px rgba(0, 0, 0, 0.3);
+}
+
+.site-header h3,
+.site-header p {
+    margin: 7px 0;
+}
+
+.main-nav {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 20px;
+  
+}
+
+.nav-button {
+    margin: 5px 3px;
+    padding: 9px 15px;
+    border: 2px solid #ffe0a8;
+    border-radius: 22px;
+    background: #fff4df;
+    transition: transform 0.25s ease, background 0.25s ease;
+    }
+.nav-button a {
+    color: #7b2417;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-button:hover,
+.nav-button.active {
+    background: #ffc45c;
+    transform: translateY(-3px);
+}
+
+/* Keeps the FAQ content centered, like the Home page */
+.container {
+    width: min(1100px, 92%);
+    margin: 0 auto;
+}
+
+.faq-page {
+    padding: 12px 0 35px;
+}
+
+.page-intro,
+.faq-categories,
+.faq-section,
+.ask-form {
+    margin: 25px 0;
+    padding: 28px 22px;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 4px 18px rgba(95, 49, 22, 0.08);
+    animation: fadeUp 0.75s ease both;
+}
+
+.page-intro {
+    text-align: center;
+    background: linear-gradient(135deg, #fff2df, #fffaf4);
+}
+
+.eyebrow {
+    margin-bottom: 5px;
+    color: #c45b25;
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.page-intro h1 {
+    margin: 5px 0 12px;
+    color: #9c2f1b;
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+}
+
+.page-intro p:last-child {
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+/* Topic shortcut links */
+.faq-categories h2,
+.faq-section h2,
+.ask-form h2 {
+    margin-top: 0;
+    color: #9c2f1b;
+    font-family: 'Oswald', Arial, sans-serif;
+}
+
+.category-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.category-links a,
+.action-link {
+    display: inline-block;
+    padding: 9px 15px;
+    border-radius: 22px;
+    color: #fff;
+    background: #a9361d;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.category-links a:hover,
+.action-link:hover {
+    color: #4d1b10;
+    background: #ffc45c;
+    transform: translateY(-3px);
+}
+
+/* FAQ cards use the native HTML details and summary elements */
+.faq-section h2 {
+    padding-bottom: 8px;
+    border-bottom: 2px solid #f0d9c4;
+}
+
+.faq-item {
+    margin: 13px 0;
+    overflow: hidden;
+    border: 1px solid #f0d9c4;
+    border-left: 5px solid #e47a27;
+    border-radius: 9px;
+    background: #fffaf4;
+    transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.faq-item:hover {
+    transform: translateX(4px);
+    box-shadow: 0 5px 14px rgba(95, 49, 22, 0.10);
+}
+
+.faq-item summary {
+    position: relative;
+    padding: 15px 42px 15px 16px;
+    color: #7b2417;
+    font-weight: bold;
+    cursor: pointer;
+    list-style: none;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::after {
+    content: "+";
+    position: absolute;
+    top: 50%;
+    right: 16px;
+    color: #c94b20;
+    font-size: 1.4rem;
+    transform: translateY(-50%);
+}
+
+.faq-item[open] summary::after {
+    content: "−";
+}
+
+.faq-item p {
+    margin: 0;
+    padding: 0 16px 16px;
+    color: #59443b;
+    animation: fadeIn 0.3s ease both;
+}
+
+.heat-title {
+    margin-top: 28px;
+    color: #a94a22;
+    font-family: 'Oswald', Arial, sans-serif;
+}
+
+.heat-guide {
+    margin: 0;
+    padding: 16px;
+    border-radius: 10px;
+    background: #fff3e6;
+}
+
+.heat-guide dt {
+    margin-top: 10px;
+    color: #9c2f1b;
+    font-weight: bold;
+}
+
+.heat-guide dt:first-child {
+    margin-top: 0;
+}
+
+.heat-guide dd {
+    margin: 3px 0 8px 18px;
+}
+
+.ask-form {
+    text-align: center;
+    background: linear-gradient(135deg, #fff0d8, #ffe0bd);
+}
+
+.ask-form p {
+    max-width: 680px;
+    margin: 0 auto 15px;
+}
+
+.site-footer {
+    padding: 25px 15px;
+    color: #fff;
+    text-align: center;
+    background: #542016;
+}
+
+.site-footer h2 {
+    margin: 5px 0;
+    font-family: 'Oswald', Arial, sans-serif;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 16px;
+    margin: 15px 0;
+}
+
+.site-footer a {
+    color: #ffd28b;
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.copyright {
+    margin-bottom: 0;
+    color: #f4d8c1;
+    font-size: 0.85rem;
+}
+
+/* Simple animations */
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-22px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Responsive layout for tablets and mobile phones */
+@media (max-width: 786px) {
+    .container {
+        width: 96%;
+    }
+
+    .page-intro,
+    .faq-categories,
+    .faq-section,
+    .ask-form {
+        padding: 20px 14px;
+        margin: 18px 0;
+    }
+
+    .nav-button {
+        padding: 8px 11px;
+        font-size: 0.9rem;
+    }
+
+    .category-links {
+        flex-direction: column;
+    }
+
+    .category-links a {
+        text-align: center;
+    }
+}
+
