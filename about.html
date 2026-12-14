@@ -1,137 +1,515 @@
 <!DOCTYPE html>
-  <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> About Us </title>
-  </head>
-    <body >
-<header>
-        <center>
-            <h1>🍔 MR. SAUCY RESTAURANT 🍕</h1>
-            <h3>Delicious Moments, Unforgettable Taste!</h3>
-            <p>
-                <b>Fresh Food | Amazing Taste | Quality Ingredients</b>
-            </p>
+<html>
+<head>
+    <title>Mr. Saucy Restaurant - About Us</title>
 
-        </center>
-        <hr>
-             <nav>
-            <center>
+    <style>
 
-              <button><a href="Home.html">HOME</a></button> &nbsp;&nbsp; | &nbsp;&nbsp;
-                <button><a href="about.html">ABOUT US</a></button> &nbsp;&nbsp; | &nbsp;&nbsp;
-                <button><a href="services.html">SERVICES</a></button> &nbsp;&nbsp; | &nbsp;&nbsp;
-                <button><a href="contact.html">CONTACT US</a></button> &nbsp;&nbsp; | &nbsp;&nbsp;
-              <button>  <a href="faqs.html">FAQs</a>
-            </center>
-        </nav>
-        <hr>
-    </header>
-    <center>
-        
-        <h3><i> <mark>Where Every Bite Tells a Story! </mark></i></h3>
-        
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fff8f2;
+        }
+       .hero {
+            background-image: 
+            url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1600");
 
-        <h1>WELCOME TO MR. SAUCY!</h1>
-        <h2>Delicious Food, Amazing Taste!</h2>
-        <p>Welcome to <b>Mr. Saucy</b>, where food meets happiness!</p>
-    </center>
-   <div>
-    <h2> <mark>About Our Restaurant</mark></h2>
-    <p>
-        Mr. Saucy is a special place for food lovers.
-       <b> We serve delicious meals prepared with fresh
-        ingredients, love and passion.</b>
-    </p>
+            background-size: cover;
+            background-position: center;
+            height: 550px;
+            text-align: center;
+            color: rgb(255, 255, 255);
+            padding-top: 120px;
+            box-sizing: border-box;
+        }
 
-    <p>
-        Our goal is to provide great taste, quality food
-        and an unforgettable dining experience.
-    </p></div>
-<div>
-    <video src="Mr.saucy.mp4" controls width="100%" height="700" autoplay ></video>
-</div>
-    <hr>
+        .hero h1 {
+            font-size: 55px;
+            margin-top: 70px;
+        }
 
-    <h2> <mark> Our Story</mark></h2>
-    <p>
-        Our journey started with a passion for cooking
-        and a dream to serve <b>amazing</b> food.
-        Today, we bring happiness to our customers
-        through every delicious bite.
-        we are serving amazing food for alomst <s>10 years </s> <b>15 years</b>
-       <center>
-        <img src="saucy.jpeg"  width="100%" >
-        </center>
-    </p>
+        .hero p {
+            font-size: 22px;
+            line-height: 1.8;
+        }
 
-    <hr>
+        .hero a {
+            background-color: #9c2f1b;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+        } 
 
-    <h2><mark> Our Mission</mark></h2>
-    <p>To serve <b> <i>fresh, tasty and high-quality</i> </b> food to everyone.</p>
+        h2 {
+            color: #9c2f1b;
+            text-align: center;
+            font-size: 35px;
+        }
+ 
 
-    <h2><mark> Our Vision</mark></h2>
-   <b>To become everyone's favorite restaurant.</b>
+        .about {
+            padding: 70px 100px;
+            text-align: center;
+            line-height: 1.9;
+            font-size: 18px;
+        }
 
-    <hr>
+        .about img {
+            width: 650px;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-top: 20px;
+        }
+ 
 
-    <h2><mark>Our Specialities</mark></h2>
-    
+        .story {
+            background-color: #f2ddd2;
+            padding: 60px;
+            text-align: center;
+            line-height: 1.9;
+            font-size: 18px;
+        }
+
+        .story img {
+            width: 80%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-top: 20px;
+        }
+ 
+
+        .special {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .food {
+            display: inline-block;
+            background-color: white;
+            width: 270px;
+            margin: 18px;
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px #d9b9aa;
+            vertical-align: top;
+        }
+
+        .food img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .food h3 {
+            color: #9c2f1b;
+            font-size: 22px;
+        }
+
+        .food p {
+            color: #555;
+            line-height: 1.6;
+        }
+
      
 
- <div>
-    
-    
-        <img src="bunn.jpeg"  >
-   <img src="juice.jpeg" height="250" width="300">
-   <img src="friez.jpeg" height="250" width="300">
-   <img src="pizza.jpeg" height="250" width="300">
-   <img src="noodles.jpeg"  >
+        .quality {
+            background-color: #6e1e12;
+            color: white;
+            padding: 60px;
+            text-align: center;
+            line-height: 2;
+        }
+
+        .quality h2 {
+            color: white;
+        }
+
+        .quality p {
+            font-size: 18px;
+        }
  
+
+        .experience {
+            padding: 60px;
+            text-align: center;
+            line-height: 1.9;
+            font-size: 18px;
+        }
+
+        .experience img {
+            width: 75%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
  
- </div>
+
+        .customer {
+            background-color: #f5e1d5;
+            padding: 60px;
+            text-align: center;
+        }
+
+        .review {
+            display: inline-block;
+            width: 250px;
+            background-color: white;
+            margin: 15px;
+            padding: 25px;
+            border-radius: 10px;
+            vertical-align: top;
+        }
+
+        .review h3 {
+            color: #9c2f1b;
+        }
  
-    <hr>
 
-    <h2><mark>Why Choose Mr. Saucy?</mark></h2>
-    <ol>
-        <li><b>Fresh Ingredients</b></li>
-        <li><b>Unique Flavors</b></li>
-        <li><b>Affordable Prices</b></li>
-        <li><b>Friendly Staff</b></li>
-        <li><b>Excellent Customer Service</b></li>
-    </ol>
-<a href="https://www.tiktok.com/@mrsaucynwl83/video/7450867757005950216?is_from_webapp=1&sender_device=pc"> Go and watch our videos on tiktok</a>
-    <hr>
+        .contact {
+            background-color: #fff8f2;
+            text-align: center;
+            padding: 50px;
+            line-height: 2;
+        }
+ 
+        .footer {
+            background-color: #6e1e12;
+            color: white;
+            text-align: center;
+            padding: 35px;
+            line-height: 1.8;
+        }
+        .site-header {
+    padding: 22px 15px 16px;
+    color: #fff;
+    text-align: center;
+    background: linear-gradient(120deg, #741b12, #c94b20, #ef8b28);
+    animation: slideDown 0.9s ease both;
+}
+.main-nav {
+    margin-top: 18px;
+}
+.nav-button {
+    margin: 5px 3px;
+    padding: 9px 15px;
+    border: 2px solid #ffe0a8;
+    border-radius: 22px;
+    background: #fff4df;
+    transition: transform 0.25s ease, background 0.25s ease;
+}
+.nav-button a {
+    color: #7b2417;
+    font-weight: bold;
+    text-decoration: none;
+}
+.nav-button:hover {
+    background: #ffc45c;
+    transform: translateY(-4px);
+}
+hr {
+    border: 0;
+    border-top: 1px solid #e8c8a5;
+    margin: 28px 0;
+}
+#restaurant-title {
+    margin: 5px 0;
+    letter-spacing: 1px;
+    text-shadow: 2px 3px 5px rgba(0, 0, 0, 0.3);
+     font-weight: 700;
+     font-family: 'Oswald', sans-serif;
+     font-weight:bold;
+}
 
-    <h2><mark>Customer Review</mark></h2>
-    <blockquote>
-        "Amazing food, wonderful taste and excellent service!"
-    </blockquote>
+    </style>
+</head>
 
-    <p><b>   Happy Customer</b></p>
-    <center>
-    <img src="Customer review.jpeg"  width="700" height="450">
-</center>
-    <hr>
+<body>
+      <header class="site-header">
+        <h1 id="restaurant-title">🍔 MR. SAUCY RESTAURANT 🍕</h1>
+        <h3>Delicious Moments, Unforgettable Taste!</h3>
+        <p><strong>Fresh Food | Amazing Taste | Quality Ingredients</strong></p>
 
-    <h2><mark>Contact Information</mark></h2>
-    <p><b>Location:</b> Islamabad, Pakistan</p>
-    <p><b>Email:</b> info@mrsaucy.com</p>
-    <p><b>Phone:</b> <small>+92 300 1234567</small></p>
+        <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-button"><a href="Home.html">HOME</a></button> &nbsp;&nbsp; | &nbsp;&nbsp;
+                <button class="nav-button"><a href="about.html">ABOUT US</a></button> &nbsp;&nbsp; | &nbsp;&nbsp;
+                <button class="nav-button"><a href="services.html">SERVICES</a></button> &nbsp;&nbsp; | &nbsp;&nbsp;
+                <button class="nav-button"><a href="contact.html">CONTACT US</a></button> &nbsp;&nbsp; | &nbsp;&nbsp;
+              <button class="nav-button">  <a href="faqs.html">FAQs</a>
+        </nav>
+    </header>
 
-    <hr>
 
-    <center>
-        <h2>Thank You For Visiting!</h2>
-        <h1>  MR. SAUCY  </h1>
-        <i>Good Food. Great Taste. Happy Moments!</i>
-         
-    </center>
+    <div class="hero">
+
+        <h1>WELCOME TO MR. SAUCY</h1>
+
+        <p>
+            A Perfect Place For Food Lovers <br>
+            Delicious Food, Fresh Ingredients & Amazing Taste
+        </p>
+
+        <a href="#about">Discover Our Story</a>
+
+    </div>
+
+ 
+
+    <div class="about" id="about">
+
+        <h2>ABOUT OUR RESTAURANT</h2>
+
+        <p>
+            Welcome to Mr. Saucy Restaurant, where great food
+            and unforgettable moments come together.
+
+            We believe that food is not just about eating.
+            It is about enjoying special moments with family,
+            friends and loved ones.
+
+            Our restaurant is dedicated to providing delicious
+            meals, excellent service and a comfortable
+            environment for everyone.
+
+            From our tasty burgers to our special pizzas,
+            every dish is prepared with care and attention.
+        </p>
+
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1000">
+
+    </div>
+ 
+
+    <div class="story">
+
+        <h2>OUR STORY</h2>
+
+        <p>
+            Mr. Saucy was created with a simple passion:
+            to serve delicious food and bring people together.
+
+            Our journey is inspired by the love of cooking,
+            creativity and quality ingredients.
+
+            We always aim to make every visit special.
+            Whether you are enjoying a meal with friends,
+            celebrating a birthday or having a family dinner,
+            Mr. Saucy welcomes you with warmth and hospitality.
+        </p>
+
+        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=1000">
+
+    </div>
+
+ 
+
+    <div class="special" id="special">
+
+        <h2>OUR SPECIALITIES</h2>
+
+        <p>
+            Explore some of our delicious food favourites.
+        </p>
+
+        <div class="food">
+
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500">
+
+            <h3>Special Burger</h3>
+
+            <p>
+                Freshly prepared burgers with delicious
+                flavours and special sauces.
+            </p>
+
+        </div>
+
+
+        <div class="food">
+
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500">
+
+            <h3>Special Pizza</h3>
+
+            <p>
+                Delicious pizza with melted cheese
+                and fresh toppings.
+            </p>
+
+        </div>
+
+
+        <div class="food">
+
+            <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=500">
+
+            <h3>Crispy Fries</h3>
+
+            <p>
+                Golden and crispy fries perfect
+                for every food lover.
+            </p>
+
+        </div>
+
+
+        <div class="food">
+
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=500">
+
+            <h3>Grilled Food</h3>
+
+            <p>
+                Tasty grilled dishes prepared
+                with delicious seasonings.
+            </p>
+
+        </div>
+
+    </div>
+
+ 
+
+    <div class="quality">
+
+        <h2>OUR PROMISE OF QUALITY</h2>
+
+        <p>
+            We believe that quality makes every meal special.
+
+            <br><br>
+
+            Fresh Ingredients - We focus on fresh and quality food.
+
+            <br>
+
+            Great Taste - Every dish is prepared with care.
+
+            <br>
+
+            Customer Satisfaction - Our customers are our priority.
+
+            <br>
+
+            Friendly Service - We want everyone to feel welcome.
+
+        </p>
+
+    </div>
+
+ 
+
+    <div class="experience">
+
+        <h2>A WONDERFUL DINING EXPERIENCE</h2>
+
+        <p>
+            At Mr. Saucy, we offer more than just delicious food.
+            We provide a welcoming place where people can relax,
+            enjoy their favourite meals and create beautiful memories.
+
+            Our comfortable atmosphere, friendly staff and
+            delicious menu make every visit enjoyable.
+
+            Whether it is a casual lunch, a family dinner
+            or a special celebration, we are always happy
+            to serve you.
+        </p>
+
+        <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=1000">
+
+    </div>
+
+ 
+
+    <div class="customer">
+
+        <h2>WHAT OUR CUSTOMERS SAY</h2>
+
+        <div class="review">
+
+            <h3>Great Taste!</h3>
+
+            <p>
+                Delicious food and a wonderful
+                dining experience.
+            </p>
+
+        </div>
+
+
+        <div class="review">
+
+            <h3>Lovely Atmosphere!</h3>
+
+            <p>
+                A comfortable place to enjoy
+                quality time with family.
+            </p>
+
+        </div>
+
+
+        <div class="review">
+
+            <h3>Excellent Service!</h3>
+
+            <p>
+                Friendly staff and tasty food.
+                Highly enjoyable experience.
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="contact" id="contact">
+
+        <h2>VISIT MR. SAUCY</h2>
+
+        <p>
+            We would love to welcome you!
+
+            <br>
+
+            Visit us and enjoy delicious food
+            with your family and friends.
+
+            <br><br>
+
+            Phone: 0300-1234567
+
+            <br>
+
+            Email: info@mrsaucy.com
+
+            <br>
+
+            Opening Hours: 12:00 PM - 11:00 PM
+
+        </p>
+
+    </div>
+ 
+    <div class="footer">
+
+        <h2 style="color:white;">MR. SAUCY RESTAURANT</h2>
+
+        <p>
+            Delicious Food | Amazing Taste | Happy Moments
+        </p>
+
+        <p>
+            © 2026 Mr. Saucy Restaurant.
+            All Rights Reserved.
+        </p>
+
+    </div>
 
 </body>
- 
-  
-
-  </html>
+</html>
