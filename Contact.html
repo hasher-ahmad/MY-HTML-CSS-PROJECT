@@ -1,6 +1,210 @@
 <!DOCTYPE html>
 <html lang="en">
+<style>
+    :root {
+        --brand: #9c2f1b;
+        --brand-dark: #6e1a0e;
+        --orange: #f08a2a;
+        --cream: #fff1de;
+        --page: #fdf6ee;
+        --text: #3a2a24;
+    }
 
+    * { box-sizing: border-box; }
+
+    body {
+        margin: 0;
+        font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+        background: var(--page);
+        color: var(--text);
+        line-height: 1.6;
+    }
+
+    /* ---------- HEADER ---------- */
+    header {
+        background: linear-gradient(135deg, var(--brand-dark) 0%, var(--brand) 40%, var(--orange) 100%);
+        color: #fff;
+        text-align: center;
+        padding: 28px 20px 24px;
+    }
+    header h1 {
+        margin: 0 0 8px;
+        font-size: 2.6rem;
+        letter-spacing: 1px;
+        text-shadow: 2px 3px 6px rgba(0, 0, 0, 0.35);
+    }
+    header h3 { margin: 0 0 10px; font-size: 1.3rem; }
+    header p  { margin: 0; font-size: 1.05rem; font-weight: 600; }
+    header hr {
+        border: 0;
+        border-top: 1px solid rgba(255, 255, 255, 0.35);
+        margin: 22px 0;
+    }
+
+    /* ---------- NAV ---------- */
+    
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 14px;
+    }
+    
+    nav a:hover,
+    nav a:focus-visible {
+        background: var(--brand);
+        color: #fff;
+        transform: translateY(-2px);
+        outline: none;
+    }
+    nav a.active { background: var(--brand); color: #fff; }
+
+    main {
+        max-width: 760px;
+        margin: 40px auto;
+        padding: 40px 44px 48px;
+        background: linear-gradient(180deg, var(--cream), #fff9f2);
+        border-radius: 18px;
+        box-shadow: 0 10px 30px rgba(156, 47, 27, 0.12);
+    }
+    main h1 {
+        margin: 0 0 28px;
+        text-align: center;
+        color: var(--brand);
+        font-size: 2.1rem;
+        text-transform: uppercase;
+    }
+
+    form div { margin-bottom: 22px; }
+
+    label {
+        display: inline-block;
+        margin-bottom: 6px;
+        font-weight: 700;
+        color: var(--brand);
+    }
+
+    input[type="text"],
+    input[type="email"],
+    textarea {
+        width: 100%;
+        padding: 12px 14px;
+        font: inherit;
+        color: var(--text);
+        background: #fff;
+        border: 2px solid #f0cfa8;
+        border-radius: 10px;
+        transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    input:focus,
+    textarea:focus {
+        outline: none;
+        border-color: var(--brand);
+        box-shadow: 0 0 0 4px rgba(156, 47, 27, 0.15);
+    }
+    textarea { resize: vertical; min-height: 130px; }
+
+    form p {
+        margin: 8px 0 0;
+        font-size: 0.92rem;
+        color: #7a5a4e;
+    }
+
+    form button[type="submit"] {
+        display: block;
+        margin: 10px auto 0;
+        padding: 14px 40px;
+        font: inherit;
+        font-weight: 700;
+        font-size: 1.05rem;
+        color: #fff;
+        background: linear-gradient(135deg, var(--brand), var(--orange));
+        border: 0;
+        border-radius: 999px;
+        cursor: pointer;
+        box-shadow: 0 6px 14px rgba(156, 47, 27, 0.3);
+        transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    form button[type="submit"]:hover,
+    form button[type="submit"]:focus-visible {
+        transform: translateY(-2px);
+        box-shadow: 0 9px 18px rgba(156, 47, 27, 0.35);
+        outline: none;
+    }
+
+    /* ---------- FOOTER ---------- */
+    footer {
+        background: var(--brand);
+        color: #fff;
+        text-align: center;
+        padding: 30px 20px 26px;
+        margin-top: 50px;
+    }
+    footer h2 { margin: 0 0 8px; letter-spacing: 1px; }
+    footer p  { margin: 6px 0; }
+    footer a {
+        color: var(--cream);
+        text-decoration: none;
+        font-weight: 600;
+        padding: 0 6px;
+    }
+    footer a:hover,
+    footer a:focus-visible { color: #fff; text-decoration: underline; }
+
+    /* ---------- MOBILE ---------- */
+    @media (max-width: 640px) {
+        header h1 { font-size: 1.7rem; }
+        main { margin: 20px 12px; padding: 28px 20px 34px; }
+        nav .sep { display: none; }
+        nav a { padding: 8px 16px; }
+    }
+    .site-header {
+    padding: 22px 15px 16px;
+    color: #fff;
+    text-align: center;
+    background: linear-gradient(120deg, #741b12, #c94b20, #ef8b28);
+    animation: slideDown 0.9s ease both;
+}
+
+#restaurant-title {
+    margin: 5px 0;
+    letter-spacing: 1px;
+    text-shadow: 2px 3px 5px rgba(0, 0, 0, 0.3);
+     font-weight: 700;
+     font-family: 'Oswald', sans-serif;
+     font-weight:bold;
+}
+
+.site-header h3,
+.site-header p {
+    margin: 7px 0;
+}
+
+.main-nav {
+    margin-top: 18px;
+}
+
+.nav-button {
+    margin: 5px 3px;
+    padding: 9px 15px;
+    border: 2px solid #ffe0a8;
+    border-radius: 22px;
+    background: #fff4df;
+    transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.nav-button a {
+    color: #7b2417;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-button:hover {
+    background: #ffc45c;
+    transform: translateY(-4px);
+}
+    </style>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,23 +212,21 @@
 </head>
 
 <body>
-    <center>
-        <h1>🍔 MR. SAUCY RESTAURANT 🍕</h1>
+     <header class="site-header">
+        <h1 id="restaurant-title">🍔 MR. SAUCY RESTAURANT 🍕</h1>
         <h3>Delicious Moments, Unforgettable Taste!</h3>
-        <p>
-            <b>Fresh Food | Amazing Taste | Quality Ingredients</b>
-        </p>
+        <p><strong>Fresh Food | Amazing Taste | Quality Ingredients</strong></p>
 
-    </center>
-    <hr>
-    <center>
-        <button> <a href="Home.html">HOME</a></button> &nbsp;&nbsp; | &nbsp;&nbsp;
-        <button> <a href="about.html">ABOUT US</a></button> &nbsp;&nbsp; | &nbsp;&nbsp;
-        <button> <a href="services.html">SERVICES</a></button> &nbsp;&nbsp; | &nbsp;&nbsp;
-        <button><a href="contact.html">CONTACT US</a></button> &nbsp;&nbsp; | &nbsp;&nbsp;
-        <button> <a href="faqs.html">FAQs</a></button>
-    </center>
-    <hr>
+        <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-button"><a href="Home.html">HOME</a></button> &nbsp;&nbsp; | &nbsp;&nbsp;
+                <button class="nav-button"><a href="about.html">ABOUT US</a></button> &nbsp;&nbsp; | &nbsp;&nbsp;
+                <button class="nav-button"><a href="services.html">SERVICES</a></button> &nbsp;&nbsp; | &nbsp;&nbsp;
+                <button class="nav-button"><a href="contact.html">CONTACT US</a></button> &nbsp;&nbsp; | &nbsp;&nbsp;
+              <button class="nav-button">  <a href="faqs.html">FAQs</a>
+        </nav>
+    </header>
+
+  
     <main>
         <h1>We Look Forward to Hosting You</h1>
 
