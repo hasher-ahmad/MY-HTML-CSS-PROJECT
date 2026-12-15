@@ -39,18 +39,8 @@ body {
 .main-nav {
     margin-top: 18px;
 }
-
-.nav-button {
-    margin: 5px 3px;
-    padding: 9px 15px;
-    border: 2px solid #ffe0a8;
-    border-radius: 22px;
-    background: #fff4df;
-    transition: transform 0.25s ease, background 0.25s ease;
-}
-
-.nav-button a {
-    color: #7b2417;
+ a {
+   
     font-weight: bold;
     text-decoration: none;
 }

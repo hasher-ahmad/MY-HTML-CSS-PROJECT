@@ -45,17 +45,8 @@ body {
   
 }
 
-.nav-button {
-    margin: 5px 3px;
-    padding: 9px 15px;
-    border: 2px solid #ffe0a8;
-    border-radius: 22px;
-    background: #fff4df;
-    transition: transform 0.25s ease, background 0.25s ease;
-    }
 .nav-button a {
-    color: #7b2417;
-    font-weight: bold;
+     font-weight: bold;
     text-decoration: none;
 }
 
@@ -65,7 +56,6 @@ body {
     transform: translateY(-3px);
 }
 
-/* Keeps the FAQ content centered, like the Home page */
 .container {
     width: min(1100px, 92%);
     margin: 0 auto;
