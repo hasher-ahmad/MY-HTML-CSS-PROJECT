@@ -1,36 +1,46 @@
-body
-{
+
+/* ==============================
+   GENERAL STYLING
+============================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
     text-align: center;
     background-color: #f6ecc9;
+    font-family: Arial, sans-serif;
 }
-header, footer
-{
-    background-color: #5d2b01;
-    padding: 20px;
-}
-h1, h2
-{
-    color:#f6ecc9;
-}
-b
-{
-    size:70;
-}
+
+/* ==============================
+   HEADER
+============================== */
+
 .site-header {
+    width: 100%;
     padding: 22px 15px 16px;
-    color: #fff;
+    color: white;
     text-align: center;
     background: linear-gradient(120deg, #741b12, #c94b20, #ef8b28);
-    animation: slideDown 0.9s ease both;
+    animation: headerDrop 1s ease both;
 }
 
 #restaurant-title {
     margin: 5px 0;
     letter-spacing: 1px;
-    text-shadow: 2px 3px 5px rgba(0, 0, 0, 0.3);
-     font-weight: 700;
-     font-family: 'Oswald', sans-serif;
-     font-weight:bold;
+    font-size: clamp(23px, 4vw, 36px);
+    text-shadow: 2px 3px 5px rgba(0,0,0,.3);
+    font-family: 'Oswald', sans-serif;
+    font-weight: bold;
 }
 
 .site-header h3,
@@ -38,18 +48,320 @@ b
     margin: 7px 0;
 }
 
+/* Header animation */
+
+@keyframes headerDrop {
+    from {
+        opacity: 0;
+        transform: translateY(-45px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ==============================
+   NAVIGATION
+============================== */
+
 .main-nav {
     margin-top: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
 }
 
- a {
-    font-weight: bold;
+.main-nav a {
+    display: inline-block;
     text-decoration: none;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-weight: bold;
+    position: relative;
+    transition: all .35s ease;
 }
 
+.main-nav a:hover {
+    background: #e67e22;
+    color: white;
+    transform: translateY(-4px);
+    box-shadow: 0 5px 15px rgba(230,126,34,.4);
+}
+
+.main-nav a:active {
+    transform: scale(.95);
+}
+
+.main-nav a:focus-visible {
+    outline: 2px solid white;
+}
+
+/* ==============================
+   HEADINGS AND TEXT
+============================== */
+
+h1,
+h2 {
+    color: #5d2b01;
+}
+
+h2 {
+    font-size: clamp(20px, 3vw, 26px);
+}
+
+p {
+    line-height: 1.6;
+}
 
 hr {
     border: 0;
     border-top: 1px solid #e8c8a5;
     margin: 28px 0;
+}
+
+/* ==============================
+   SERVICES TABLE
+   Existing HTML table preserved
+============================== */
+
+table {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+    border-spacing: 20px;
+    table-layout: fixed;
+}
+
+td {
+    width: 33.33%;
+    padding: 18px;
+    vertical-align: top;
+    background: #fffaf0;
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(93,43,1,.15);
+    overflow: hidden;
+    transition: transform .4s ease, box-shadow .4s ease;
+}
+
+td:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 12px 25px rgba(93,43,1,.25);
+}
+
+td h2 {
+    color: #5d2b01;
+}
+
+/* ==============================
+   PICTURE STYLING
+============================== */
+
+td img {
+    display: block;
+    width: 100%;
+    max-width: 250px;
+    height: 170px;
+    object-fit: cover;
+    margin: 0 auto;
+    border-radius: 10px;
+    transition: transform .6s ease, filter .6s ease;
+    animation: pictureEnter 1s ease both;
+}
+
+/* Different picture entrance animation */
+
+td:nth-child(1) img {
+    animation-delay: .15s;
+}
+
+td:nth-child(2) img {
+    animation-delay: .3s;
+}
+
+td:nth-child(3) img {
+    animation-delay: .45s;
+}
+
+tr:nth-child(2) img {
+    animation-delay: .6s;
+}
+
+tr:nth-child(3) img {
+    animation-delay: .75s;
+}
+
+td:hover img {
+    transform: scale(1.07);
+    filter: brightness(1.1);
+}
+
+/* Picture animation */
+
+@keyframes pictureEnter {
+    from {
+        opacity: 0;
+        transform: translateY(45px) scale(.88);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* ==============================
+   FOOTER
+============================== */
+
+footer {
+    width: 100%;
+    background-color: #5d2b01;
+    color: white;
+    padding: 25px 15px;
+}
+
+footer a,
+footer button {
+    transition: all .3s ease;
+}
+
+footer a:hover,
+footer button:hover {
+    transform: translateY(-3px);
+}
+
+/* ==============================
+   TABLET RESPONSIVENESS
+============================== */
+
+@media screen and (max-width: 900px) {
+
+    table {
+        width: 96%;
+        border-spacing: 12px;
+    }
+
+    td {
+        padding: 13px;
+    }
+
+    td img {
+        height: 160px;
+    }
+
+    .main-nav a {
+        padding: 9px 12px;
+    }
+}
+
+/* ==============================
+   MOBILE RESPONSIVENESS
+============================== */
+
+@media screen and (max-width: 600px) {
+
+    .site-header {
+        padding: 18px 10px;
+    }
+
+    #restaurant-title {
+        font-size: 24px;
+    }
+
+    .site-header h3 {
+        font-size: 16px;
+    }
+
+    .site-header p {
+        font-size: 13px;
+    }
+
+    /* Navigation automatically wraps */
+    .main-nav {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .main-nav a {
+        width: 100%;
+        max-width: 220px;
+        padding: 9px;
+    }
+
+    /* Table becomes single column */
+    table {
+        width: 94%;
+        margin: 20px auto;
+        border-spacing: 0;
+    }
+
+    tbody {
+        display: block;
+        width: 100%;
+    }
+
+    tr {
+        display: block;
+        width: 100%;
+    }
+
+    td {
+        display: block;
+        width: 100%;
+        margin: 0 0 22px;
+        padding: 15px;
+    }
+
+    td img {
+        width: 100%;
+        max-width: 100%;
+        height: 210px;
+    }
+
+    td h2 {
+        font-size: 21px;
+    }
+
+    footer {
+        padding: 20px 10px;
+    }
+}
+
+/* ==============================
+   SMALL MOBILE SCREENS
+============================== */
+
+@media screen and (max-width: 380px) {
+
+    #restaurant-title {
+        font-size: 21px;
+    }
+
+    td img {
+        height: 180px;
+    }
+
+    td {
+        padding: 10px;
+    }
+}
+
+/* ==============================
+   REDUCED MOTION ACCESSIBILITY
+============================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+        scroll-behavior: auto !important;
+    }
 }
