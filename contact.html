@@ -240,15 +240,6 @@ form button[type="submit"]:active {
    FOOTER
 ========================= */
 
-footer {
-    background: var(--brand);
-    color: #fff;
-    text-align: center;
-    padding: 30px 20px 26px;
-    margin-top: 50px;
-    animation: footerAppear 1s ease .5s both;
-}
-
 @keyframes footerAppear {
     from {
         opacity: 0;
@@ -259,32 +250,6 @@ footer {
         transform: translateY(0);
     }
 }
-
-footer h2 {
-    margin: 0 0 8px;
-    letter-spacing: 1px;
-}
-
-footer p {
-    margin: 6px 0;
-}
-
-footer a {
-    display: inline-block;
-    color: var(--cream);
-    text-decoration: none;
-    font-weight: 600;
-    padding: 4px 6px;
-    transition: all .3s ease;
-}
-
-footer a:hover,
-footer a:focus-visible {
-    color: #fff;
-    text-decoration: underline;
-    transform: translateY(-3px);
-}
-
 /* =========================
    TABLET RESPONSIVENESS
 ========================= */
@@ -365,15 +330,6 @@ footer a:focus-visible {
         width: 100%;
         padding: 13px 20px;
     }
-
-    footer {
-        padding: 25px 12px;
-        margin-top: 30px;
-    }
-
-    footer p {
-        line-height: 2;
-    }
 }
 
 /* =========================
@@ -396,10 +352,6 @@ footer a:focus-visible {
 
     main h1 {
         font-size: 1.35rem;
-    }
-
-    footer h2 {
-        font-size: 1.2rem;
     }
 }
 
@@ -487,6 +439,68 @@ footer a:focus-visible {
     }
 }
 
+/* =====================================
+   COMMON MR. SAUCY FOOTER
+===================================== */
+
+.site-footer {
+    padding: 22px 12px;
+    color: #fff;
+    text-align: center;
+    background: #542016;
+}
+
+.site-footer hr {
+    border: 0;
+    border-top: 1px solid #e8c8a5;
+    margin: 28px 0;
+}
+
+.site-footer h2 {
+    color: white;
+    margin: 0 0 8px;
+}
+
+.site-footer p {
+    margin: 6px 0;
+    line-height: 1.8;
+}
+
+.site-footer a {
+    color: #ffd28b;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.site-footer a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.back-to-top {
+    margin-top: 18px;
+}
+
+/* MOBILE FOOTER */
+
+@media (max-width: 600px) {
+
+    .site-footer {
+        padding: 20px 12px;
+    }
+
+    .site-footer h2 {
+        font-size: 20px;
+    }
+
+    .site-footer p {
+        font-size: 14px;
+        line-height: 2;
+    }
+}
+
+
     </style>
 <head>
     <meta charset="UTF-8">
@@ -494,7 +508,7 @@ footer a:focus-visible {
     <title>Contact</title>
 </head>
 
-<body>
+<body id="top">
      <header class="site-header">
         <h1 id="restaurant-title">🍔 MR. SAUCY RESTAURANT 🍕</h1>
         <h3>Delicious Moments, Unforgettable Taste!</h3>
@@ -553,22 +567,35 @@ footer a:focus-visible {
 
         </section>
     </main>
-    <footer>
-        <hr>
-        <center>
-            <h2>🍔 MR. SAUCY RESTAURANT 🍕</h2>
-            <p>
-                Delicious Food | Amazing Taste | Happy Moments
-            </p>
-            <p>
-                <a href="index.html">Home</a> |
-                <a href="about.html">About Us</a> |
-                <a href="services.html">Services</a> |
-                <a href="contact.html">Contact Us</a> |
-                <a href="faqs.html">FAQs</a>
-            </p>
-        </center>
-    </footer>
+   
+<footer id="site-footer" class="site-footer">
+
+    <hr>
+
+    <center>
+
+        <h2>🍔 MR. SAUCY RESTAURANT 🍕</h2>
+
+        <p>
+            Delicious Food | Amazing Taste | Happy Moments
+        </p>
+
+        <p>
+            <a href="index.html">Home</a> |
+            <a href="about.html">About Us</a> |
+            <a href="services.html">Services</a> |
+            <a href="contact.html">Contact Us</a> |
+            <a href="faqs.html">FAQs</a>
+        </p>
+
+    </center>
+
+    <p class="back-to-top">
+        <a href="#top">Back to top ↑</a>
+    </p>
+
+</footer>
+
 
 </body>
 

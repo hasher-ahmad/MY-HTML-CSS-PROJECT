@@ -532,15 +532,6 @@ body {
         margin-left: 12px;
         font-size: .9rem;
     }
-
-    .footer-links {
-        flex-direction: column;
-        gap: 10px;
-    }
-
-    .site-footer {
-        padding: 22px 12px;
-    }
 }
 
 /* =================================

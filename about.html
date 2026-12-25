@@ -588,10 +588,6 @@ body {
     .food img {
         height: 210px;
     }
-
-    .footer {
-        padding: 25px 15px;
-    }
 }
 /* Hide checkbox */
 #menu-toggle {
@@ -664,11 +660,73 @@ body {
     }
 }
 
+/* =====================================
+   COMMON MR. SAUCY FOOTER
+===================================== */
+
+.site-footer {
+    padding: 22px 12px;
+    color: #fff;
+    text-align: center;
+    background: #542016;
+}
+
+.site-footer hr {
+    border: 0;
+    border-top: 1px solid #e8c8a5;
+    margin: 28px 0;
+}
+
+.site-footer h2 {
+    color: white;
+    margin: 0 0 8px;
+}
+
+.site-footer p {
+    margin: 6px 0;
+    line-height: 1.8;
+}
+
+.site-footer a {
+    color: #ffd28b;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.site-footer a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.back-to-top {
+    margin-top: 18px;
+}
+
+/* MOBILE FOOTER */
+
+@media (max-width: 600px) {
+
+    .site-footer {
+        padding: 20px 12px;
+    }
+
+    .site-footer h2 {
+        font-size: 20px;
+    }
+
+    .site-footer p {
+        font-size: 14px;
+        line-height: 2;
+    }
+}
+
+
 
     </style>
 </head>
 
-<body>
+<body id="top">
     <header class="site-header">
         <h1 id="restaurant-title">🍔 MR. SAUCY RESTAURANT 🍕</h1>
         <h3>Delicious Moments, Unforgettable Taste!</h3>
@@ -963,6 +1021,35 @@ body {
         </p>
 
     </div>
+
+<footer id="site-footer" class="site-footer">
+
+    <hr>
+
+    <center>
+
+        <h2>🍔 MR. SAUCY RESTAURANT 🍕</h2>
+
+        <p>
+            Delicious Food | Amazing Taste | Happy Moments
+        </p>
+
+        <p>
+            <a href="index.html">Home</a> |
+            <a href="about.html">About Us</a> |
+            <a href="services.html">Services</a> |
+            <a href="contact.html">Contact Us</a> |
+            <a href="faqs.html">FAQs</a>
+        </p>
+
+    </center>
+
+    <p class="back-to-top">
+        <a href="#top">Back to top ↑</a>
+    </p>
+
+</footer>
+
 
 </body>
 
