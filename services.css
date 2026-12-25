@@ -365,3 +365,73 @@ footer button:hover {
         scroll-behavior: auto !important;
     }
 }
+/* Hide checkbox */
+#menu-toggle {
+    display: none;
+}
+
+/* Hide hamburger on desktop */
+.menu-icon {
+    display: none;
+}
+
+@media (max-width: 600px) {
+
+    /* Hamburger button */
+    .menu-icon {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 6px;
+        width: 42px;
+        height: 38px;
+        margin: 15px auto;
+        cursor: pointer;
+        background: transparent;
+    }
+
+    .menu-icon span {
+        width: 27px;
+        height: 3px;
+        background: white;
+        border-radius: 3px;
+    }
+
+    /* No background change on click or hover */
+    .menu-icon:hover,
+    .menu-icon:active,
+    #menu-toggle:checked + .menu-icon {
+        background: transparent;
+    }
+
+    /* Hide menu initially */
+    .main-nav {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        gap: 5px;
+    }
+
+    /* Show menu on click */
+    #menu-toggle:checked ~ .main-nav {
+        display: flex;
+    }
+
+    .main-nav a {
+        font-size: 16px;
+        padding: 10px;
+    }
+
+    /* Normal readable font sizes */
+    .about,
+    .story,
+    .experience {
+        font-size: 17px;
+    }
+
+    .quality p,
+    .contact p {
+        font-size: 17px;
+    }
+}

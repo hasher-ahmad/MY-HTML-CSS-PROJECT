@@ -3,7 +3,7 @@
 
 <head>
     <title>Mr. Saucy Restaurant - About Us</title>
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <style>
         body {
             margin: 0;
@@ -593,16 +593,77 @@ body {
         padding: 25px 15px;
     }
 }
+/* Hide checkbox */
+#menu-toggle {
+    display: none;
+}
 
-/* Reduced motion accessibility */
-@media (prefers-reduced-motion: reduce) {
-    *,
-    *::before,
-    *::after {
-        animation: none !important;
-        transition: none !important;
+/* Hide hamburger on desktop */
+.menu-icon {
+    display: none;
+}
+
+@media (max-width: 600px) {
+
+    /* Hamburger button */
+    .menu-icon {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 6px;
+        width: 42px;
+        height: 38px;
+        margin: 15px auto;
+        cursor: pointer;
+        background: transparent;
+    }
+
+    .menu-icon span {
+        width: 27px;
+        height: 3px;
+        background: white;
+        border-radius: 3px;
+    }
+
+    /* No background change on click or hover */
+    .menu-icon:hover,
+    .menu-icon:active,
+    #menu-toggle:checked + .menu-icon {
+        background: transparent;
+    }
+
+    /* Hide menu initially */
+    .main-nav {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        gap: 5px;
+    }
+
+    /* Show menu on click */
+    #menu-toggle:checked ~ .main-nav {
+        display: flex;
+    }
+
+    .main-nav a {
+        font-size: 16px;
+        padding: 10px;
+    }
+
+    /* Normal readable font sizes */
+    .about,
+    .story,
+    .experience {
+        font-size: 17px;
+    }
+
+    .quality p,
+    .contact p {
+        font-size: 17px;
     }
 }
+
 
     </style>
 </head>
@@ -613,13 +674,25 @@ body {
         <h3>Delicious Moments, Unforgettable Taste!</h3>
         <p><strong>Fresh Food | Amazing Taste | Quality Ingredients</strong></p>
 
-        <nav class="main-nav" aria-label="Main navigation">
-            <a href="index.html">HOME</a> &nbsp;&nbsp; | &nbsp;&nbsp;
-            <a href="about.html">ABOUT US</a> &nbsp;&nbsp; | &nbsp;&nbsp;
-            <a href="services.html">SERVICES</a> &nbsp;&nbsp; | &nbsp;&nbsp;
-            <a href="contact.html">CONTACT US</a>&nbsp;&nbsp; | &nbsp;&nbsp;
-            <a href="faqs.html">FAQs</a>
-        </nav>
+   <div class="nav-wrapper">
+
+    <input type="checkbox" id="menu-toggle">
+
+    <label for="menu-toggle" class="menu-icon">
+        <span></span>
+        <span></span>
+        <span></span>
+    </label>
+
+    <nav class="main-nav">
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT US</a>
+        <a href="services.html">SERVICES</a>
+        <a href="contact.html">CONTACT US</a>
+        <a href="faqs.html">FAQs</a>
+    </nav>
+
+</div>
     </header>
 
 
