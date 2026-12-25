@@ -361,7 +361,10 @@ body {
     text-decoration: underline;
     transform: translateY(-3px);
 }
-
+.image{
+    width: 90%;
+    margin-left: 5%;
+}
 .copyright {
     margin-bottom: 0;
     color: #f4d8c1;
