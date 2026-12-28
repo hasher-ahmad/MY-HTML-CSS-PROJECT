@@ -1,8 +1,3 @@
-
-/* ==============================
-   GENERAL STYLING
-============================== */
-
 * {
     box-sizing: border-box;
 }
@@ -330,26 +325,10 @@ td:hover img {
         padding: 10px;
     }
 }
-
-/* ==============================
-   REDUCED MOTION ACCESSIBILITY
-============================== */
-
-@media (prefers-reduced-motion: reduce) {
-
-    *,
-    *::before,
-    *::after {
-        animation-duration: .01ms !important;
-        transition-duration: .01ms !important;
-        scroll-behavior: auto !important;
-    }
-}
 /* Hide checkbox */
 #menu-toggle {
     display: none;
 }
-
 /* Hide hamburger on desktop */
 .menu-icon {
     display: none;
@@ -416,9 +395,9 @@ td:hover img {
     }
 }
 
-/* =====================================
-   COMMON MR. SAUCY FOOTER
-===================================== */
+/* 
+   MR. SAUCY FOOTER
+ */
 
 .site-footer {
     padding: 22px 12px;

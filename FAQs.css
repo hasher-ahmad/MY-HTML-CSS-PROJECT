@@ -1,8 +1,4 @@
 
-/* =================================
-   GENERAL STYLING
-================================= */
-
 * {
     box-sizing: border-box;
 }
@@ -26,9 +22,9 @@ body {
     margin: 0 auto;
 }
 
-/* =================================
+/* 
    HEADER
-================================= */
+ */
 
 .site-header {
     padding: 22px 15px 16px;
@@ -563,22 +559,6 @@ body {
         font-size: .85rem;
     }
 }
-
-/* =================================
-   ACCESSIBILITY
-================================= */
-
-@media (prefers-reduced-motion: reduce) {
-
-    *,
-    *::before,
-    *::after {
-        animation-duration: .01ms !important;
-        transition-duration: .01ms !important;
-        scroll-behavior: auto !important;
-    }
-}
-
 /* =================================
    MOBILE HAMBURGER NAVIGATION
 ================================= */

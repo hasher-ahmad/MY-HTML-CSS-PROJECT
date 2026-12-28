@@ -26,9 +26,9 @@ body {
     margin: 5px 0;
     letter-spacing: 1px;
     text-shadow: 2px 3px 5px rgba(0, 0, 0, 0.3);
-     font-weight: 700;
-     font-family: 'Oswald', sans-serif;
-     font-weight:bold;
+    font-weight: 700;
+    font-family: 'Oswald', sans-serif;
+
 }
 
 .site-header h3,
@@ -39,8 +39,9 @@ body {
 .main-nav {
     margin-top: 18px;
 }
- a {
-   
+
+a {
+
     font-weight: bold;
     text-decoration: none;
 }
@@ -48,12 +49,6 @@ body {
 .nav-button:hover {
     background: #ffc45c;
     transform: translateY(-4px);
-}
-
-hr {
-    border: 0;
-    border-top: 1px solid #e8c8a5;
-    margin: 28px 0;
 }
 
 .container {
@@ -67,20 +62,20 @@ section {
     border-radius: 14px;
     background: #fff;
     box-shadow: 0 4px 18px rgba(95, 49, 22, 0.08);
-    animation: fadeUp 0.8s ease both;
+
 }
 
 section h1 {
     color: #9c2f1b;
-    font-family:oswald,sans-serif;
-     font-weight: 700;
+    font-family: oswald, sans-serif;
+    font-weight: 700;
 }
 
 section h2,
 section h3 {
     color: #a94a22;
-     font-family:oswald,sans-serif;
-      font-weight: 700;
+    font-family: oswald, sans-serif;
+    font-weight: 700;
 }
 
 .hero-section {
@@ -124,7 +119,7 @@ figcaption {
     width: 100%;
     border-collapse: collapse;
     overflow: hidden;
-    border-radius: 10px;
+    border-radius: 16px;
     background: #fff;
 }
 
@@ -144,7 +139,6 @@ figcaption {
     padding: 12px;
     border: 1px solid #f0d9c4;
 }
-
 .food-table tr:nth-child(even),
 .deals-table tr:nth-child(even) {
     background: #fff3e6;
@@ -173,7 +167,7 @@ figcaption {
 }
 
 .chef-image img:hover {
-    transform: scale(1.035) rotate(-1deg);
+    transform: scale(1.035) rotate(-2deg);
 }
 
 .action-link,
@@ -240,11 +234,13 @@ figcaption {
 .back-to-top {
     margin-top: 18px;
 }
+
 @keyframes slideDown {
     from {
         opacity: 0;
         transform: translateY(-22px);
     }
+
     to {
         opacity: 1;
         transform: translateY(0);
@@ -282,13 +278,9 @@ figcaption {
 /* Active keyboard focus */
 .main-nav a:focus-visible {
     outline: 2px solid #753a07;
-   }
+}
 
-/* =================================
-   MOBILE HAMBURGER NAVIGATION
-================================= */
-
-/* Hide checkbox and hamburger on desktop */
+/* MOBILE HAMBURGER NAVIGATION Hide checkbox and hamburger on desktop */
 
 #menu-toggle,
 .menu-icon {
@@ -316,8 +308,7 @@ figcaption {
         width: 35px;
         height: 27px;
         padding: 2px;
-        cursor: pointer;
-        z-index: 10;
+        cursor: pointer; 
     }
 
     .menu-icon span {
@@ -343,21 +334,21 @@ figcaption {
 
     /* Show menu when checkbox is checked */
 
-    #menu-toggle:checked ~ .main-nav {
+    #menu-toggle:checked~.main-nav {
         display: flex;
     }
 
     /* Hamburger changes into X */
 
-    #menu-toggle:checked + .menu-icon span:first-child {
+    #menu-toggle:checked+.menu-icon span:first-child {
         transform: translateY(9px) rotate(45deg);
     }
 
-    #menu-toggle:checked + .menu-icon span:nth-child(2) {
+    #menu-toggle:checked+.menu-icon span:nth-child(2) {
         opacity: 0;
     }
 
-    #menu-toggle:checked + .menu-icon span:last-child {
+    #menu-toggle:checked+.menu-icon span:last-child {
         transform: translateY(-9px) rotate(-45deg);
     }
 
@@ -380,9 +371,9 @@ figcaption {
     }
 }
 
-/* =====================================
+/*
    RESPONSIVE HOME PAGE
-===================================== */
+ */
 
 /* Prevent unwanted horizontal scrolling */
 
@@ -396,10 +387,9 @@ img {
     max-width: 100%;
 }
 
-/* =====================================
+/* 
    DESKTOP NAVIGATION
-===================================== */
-
+ */
 .nav-wrapper {
     width: 100%;
     display: flex;
@@ -416,11 +406,9 @@ img {
 .menu-icon {
     display: none;
 }
-
-/* =====================================
+/*
    TABLET RESPONSIVENESS
-===================================== */
-
+*/
 @media screen and (max-width: 900px) {
 
     .container {
@@ -469,11 +457,9 @@ img {
         font-size: 14px;
     }
 }
-
-/* =====================================
+/*
    MOBILE NAVIGATION
-===================================== */
-
+ */
 @media screen and (max-width: 600px) {
 
     .site-header {
@@ -517,12 +503,6 @@ img {
         border-radius: 5px;
         transition: all .35s ease;
     }
-
-    #menu-toggle:focus-visible + .menu-icon {
-        outline: 2px solid white;
-        outline-offset: 5px;
-    }
-
     /* Hide navbar initially */
 
     .main-nav {
@@ -536,7 +516,7 @@ img {
 
     /* Open navbar on click */
 
-    #menu-toggle:checked ~ .main-nav {
+    #menu-toggle:checked~.main-nav {
         display: flex;
         animation: mobileMenu .4s ease both;
     }
@@ -546,20 +526,20 @@ img {
         max-width: 250px;
         padding: 10px;
         text-align: center;
-        background: rgba(255,255,255,.08);
+        background: rgba(255, 255, 255, .08);
     }
 
     /* Hamburger to cross animation */
 
-    #menu-toggle:checked + .menu-icon span:first-child {
+    #menu-toggle:checked+.menu-icon span:first-child {
         transform: translateY(9px) rotate(45deg);
     }
 
-    #menu-toggle:checked + .menu-icon span:nth-child(2) {
+    #menu-toggle:checked+.menu-icon span:nth-child(2) {
         opacity: 0;
     }
 
-    #menu-toggle:checked + .menu-icon span:last-child {
+    #menu-toggle:checked+.menu-icon span:last-child {
         transform: translateY(-9px) rotate(-45deg);
     }
 
@@ -667,20 +647,17 @@ img {
     }
 
     /* Footer */
-
     .site-footer {
         padding: 20px 12px;
     }
-
     .site-footer p {
         line-height: 2;
     }
 }
 
-/* =====================================
+/* 
    SMALL MOBILE SCREENS
-===================================== */
-
+*/
 @media screen and (max-width: 380px) {
 
     #restaurant-title {
@@ -713,9 +690,9 @@ img {
     }
 }
 
-/* =====================================
+/* 
    MOBILE MENU ANIMATION
-===================================== */
+*/
 
 @keyframes mobileMenu {
     from {
@@ -729,11 +706,10 @@ img {
     }
 }
 
-/* =====================================
+/* 
    ACCESSIBILITY
-===================================== */
-
-@media (prefers-reduced-motion: reduce) {
+*/
+/* @media (prefers-reduced-motion: reduce) {
 
     *,
     *::before,
@@ -741,4 +717,4 @@ img {
         animation-duration: .01ms !important;
         transition-duration: .01ms !important;
     }
-}
+} */
