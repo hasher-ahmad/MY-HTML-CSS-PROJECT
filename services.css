@@ -16,9 +16,9 @@ body {
     font-family: Arial, sans-serif;
 }
 
-/* ==============================
+/* 
    HEADER
-============================== */
+ */
 
 .site-header {
     width: 100%;
@@ -57,9 +57,9 @@ body {
     }
 }
 
-/* ==============================
+/* 
    NAVIGATION
-============================== */
+ */
 
 .main-nav {
     margin-top: 18px;
@@ -102,9 +102,9 @@ body {
     text-align: justify;
     line-height: 1.8;
 }
-/* ==============================
+/*
    HEADINGS AND TEXT
-============================== */
+ */
 
 h1,
 h2 {
@@ -125,10 +125,10 @@ hr {
     margin: 28px 0;
 }
 
-/* ==============================
+/* 
    SERVICES TABLE
    Existing HTML table preserved
-============================== */
+ */
 
 table {
     width: 90%;
@@ -158,9 +158,9 @@ td h2 {
     color: #5d2b01;
 }
 
-/* ==============================
+/* 
    PICTURE STYLING
-============================== */
+ */
 
 td img {
     display: block;
@@ -214,9 +214,9 @@ td:hover img {
         transform: translateY(0) scale(1);
     }
 }
-/* ==============================
+/* 
    TABLET RESPONSIVENESS
-============================== */
+ */
 
 @media screen and (max-width: 900px) {
 
@@ -238,9 +238,9 @@ td:hover img {
     }
 }
 
-/* ==============================
+/* 
    MOBILE RESPONSIVENESS
-============================== */
+ */
 
 @media screen and (max-width: 600px) {
 
@@ -307,9 +307,9 @@ td:hover img {
     }
 }
 
-/* ==============================
+/* 
    SMALL MOBILE SCREENS
-============================== */
+ */
 
 @media screen and (max-width: 380px) {
 
